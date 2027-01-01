@@ -1,0 +1,17 @@
+{
+  "last_completed_key": "2026-12-30|3",
+  "last_completed_at": "2026-12-31T11:06:28",
+  "last_finished_at": "2026-12-31T06:00:00",
+  "last_result": {
+    "saved": 22,
+    "failed": 0,
+    "root": "C:\\Users\\ADMIN\\Documents\\Gurutex_Reports",
+    "whatsapp": {
+      "enabled": true,
+      "sent": 68,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "last_pending_at": "2026-12-23T22:30:30"
+}

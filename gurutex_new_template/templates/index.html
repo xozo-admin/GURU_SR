@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guruvayurappan textile inventory workspace</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<aside class="sidebar">
+ <div class="workspace"><span class="workspace-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#database"></use></svg></span><div>Guruvayurappan textile<small>Inventory workspace</small></div><span class="workspace-arrow"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#chevron-down"></use></svg></span></div>
+ <div class="nav-label">Inventory explorer</div>
+ <nav>
+  <button data-page="overview" class="active"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#layout-dashboard"></use></svg> Stock overview</button>
+  <button data-page="materials"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#layers"></use></svg> Raw materials</button>
+  <button data-page="products"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#package"></use></svg> Product master</button>
+  <button data-page="production_masters"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#factory"></use></svg> Production master</button>
+  <button data-page="mis"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#clipboard-list"></use></svg> MIS</button>
+ <button data-page="strength_reports"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#factory"></use></svg> Shift strength</button>
+ <button data-page="strength_labour"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#layers"></use></svg> Labour / machines</button>
+ <button data-page="strength_cleaning"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#package"></use></svg> Cleaning & mixing</button>
+  <button data-page="production"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#factory"></use></svg> Yarn stock</button>
+  <button data-page="movements"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#arrow-left-right"></use></svg> Godown stock</button>
+  <button data-page="rpt"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/icons.svg#weight"></use></svg> RPT</button>
+ </nav>
+</aside>
+<div class="shell">
+ <header><div>Workspace <span class="slash">/</span> <span id="breadcrumb">Stock overview</span></div></header>
+ <main>
+  <div class="page-heading"><div><div class="eyebrow">INVENTORY MANAGEMENT</div><h1 id="page-title">Stock overview</h1><p id="page-description">Daily opening yarn and raw-material stock in the workbook format.</p></div></div>
+  <div id="stats" class="stats"></div>
+  <div id="tabs" class="tabs"></div>
+  <section id="content"></section>
+ </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/solar.js"></script>
+<script src="/static/wind.js"></script>
+<script src="/static/wind-config.js"></script>
+<script src="/static/app.js?v=20261028-2"></script>
+</body></html>

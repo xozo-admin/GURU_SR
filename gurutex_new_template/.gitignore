@@ -1,0 +1,16 @@
+__pycache__/
+*.db
+.env
+*.log
+.venv/
+.solaredge-session/
+.solaredge-auto-session/
+.solaredge-auto-session-v2/
+.solaredge-auto-session-solar2/
+.solaredge-solar2-discovery*/
+.solaredge-credentials
+.solaredge-credentials-solar2
+.renom-credentials
+.scada-credentials
+.renom-auto-session/
+.scada-auto-session/

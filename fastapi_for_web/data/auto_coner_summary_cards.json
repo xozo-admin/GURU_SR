@@ -1,0 +1,66 @@
+{
+    "status": "success",
+    "source": "mss_live_json_cache",
+    "updated_at": "2026-12-31T06:09:38.259691+00:00",
+    "refresh_interval_seconds": 60,
+    "cards": [
+        {
+            "title": "MG Hall",
+            "accentColor": "from-blue-500 to-cyan-400",
+            "production": {
+                "PRKG": 2422,
+                "NDOF": 1274,
+                "NCOP": 59177
+            },
+            "efficiency": {
+                "AEF": "82.3%",
+                "SEF": "86.0%"
+            },
+            "unitOp": {
+                "MIS": "10.5%",
+                "AEF": "82.3%"
+            },
+            "progress": 86,
+            "href": "/production/auto-coner?machineGroup=10543&lot=all&period=all"
+        },
+        {
+            "title": "LC Hall",
+            "accentColor": "from-emerald-500 to-teal-400",
+            "production": {
+                "PRKG": 2383,
+                "NDOF": 1182,
+                "NCOP": 68440
+            },
+            "efficiency": {
+                "AEF": "95.8%",
+                "SEF": "81.8%"
+            },
+            "unitOp": {
+                "MIS": "12.3%",
+                "AEF": "95.8%"
+            },
+            "progress": 82,
+            "href": "/production/auto-coner?machineGroup=10544&lot=all&period=all"
+        },
+        {
+            "title": "VORTEX",
+            "accentColor": "from-violet-500 to-purple-400",
+            "production": {
+                "PRKG": 1692,
+                "NDOF": 843
+            },
+            "efficiency": {
+                "OEFF": "95.9%",
+                "MEFF": "95.9%"
+            },
+            "unitOp": {
+                "CUT/Y": "13.3%"
+            },
+            "progress": 96,
+            "href": "/production/auto-coner?machineGroup=10545&lot=all&period=all"
+        }
+    ],
+    "errors": [],
+    "retry_results": [],
+    "failed_requests": []
+}

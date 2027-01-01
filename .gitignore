@@ -1,0 +1,71 @@
+﻿
+node_modules/
+.next/
+dist/
+build/
+out/
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Node dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+.rpt-eb-build/
+
+# Build folders
+dist/
+build/
+release/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large archives
+*.rar
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Executable files
+*.exe
+*.msi
+*.dll
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Cache and logs
+.cache/
+*.pack
+*.log
+coverage/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,69 @@
+{
+  "sent_alerts": {},
+  "preparatory_stopped_since": {
+    "Automation_System_Unit1|BR|B-LA6": {
+      "database": "Automation_System_Unit1",
+      "department": "BR",
+      "machine_number": "B-LA6",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:30:33",
+      "last_seen_at": "2026-12-31T11:39:39"
+    },
+    "Automation_System_Unit1|BR|B-AIRTEC": {
+      "database": "Automation_System_Unit1",
+      "department": "BR",
+      "machine_number": "B-AIRTEC",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:30:33",
+      "last_seen_at": "2026-12-31T11:39:39"
+    },
+    "Automation_System_Unit1|BR|B-UNIMIX": {
+      "database": "Automation_System_Unit1",
+      "department": "BR",
+      "machine_number": "B-UNIMIX",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:30:33",
+      "last_seen_at": "2026-12-31T11:39:39"
+    },
+    "Automation_System_Unit1|SL|BR01": {
+      "database": "Automation_System_Unit1",
+      "department": "SL",
+      "machine_number": "BR01",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:37:38",
+      "last_seen_at": "2026-12-31T11:39:39"
+    },
+    "Automation_System_Unit2|DF|DF02": {
+      "database": "Automation_System_Unit2",
+      "department": "DF",
+      "machine_number": "DF02",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:38:16",
+      "last_seen_at": "2026-12-31T11:39:45"
+    },
+    "Automation_System_Unit2|SL|BR02": {
+      "database": "Automation_System_Unit2",
+      "department": "SL",
+      "machine_number": "BR02",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:38:39",
+      "last_seen_at": "2026-12-31T11:39:45"
+    },
+    "Automation_System_Unit1|CD|CD07": {
+      "database": "Automation_System_Unit1",
+      "department": "CD",
+      "machine_number": "CD07",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:39:39",
+      "last_seen_at": "2026-12-31T11:39:39"
+    },
+    "Automation_System_Unit1|SF|SF01": {
+      "database": "Automation_System_Unit1",
+      "department": "SF",
+      "machine_number": "SF01",
+      "machine_status": "Idle",
+      "first_seen_at": "2026-12-31T11:39:39",
+      "last_seen_at": "2026-12-31T11:39:39"
+    }
+  }
+}
